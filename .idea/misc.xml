@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/api-gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/config-server/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/eureka-server/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/citizen-service/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/feedback-service/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/identity-service/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/reporting-service/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/compliance-service/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/resolution-service/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/notification-service/pom.xml" />
+        <option value="$PROJECT_DIR$/Civic-connect/Civicconnect_Backend/service-request-service/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
